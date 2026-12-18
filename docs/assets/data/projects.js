@@ -15,7 +15,6 @@
 window.CATEGORIES = [
   { id: "optical-computing",  label: "光学计算" },
   { id: "generative",         label: "生成模型" },
-  { id: "light-field",        label: "光场调控" },
   { id: "metasurface",        label: "超表面" },
   { id: "inverse-design",     label: "逆向设计" },
   { id: "surrogate",          label: "代理模型" },
@@ -128,19 +127,6 @@ window.REPRODUCTIONS = [
     tags: ["MATLAB", "双相位编码", "4f系统", "OAM", "角谱法"],
     cover: "assets/img/double-phase-encoding-vortex-array/dpe_validation.png",
     href: "reproductions/double-phase-encoding-vortex-array.html"
-  },
-  {
-    no: 8,
-    slug: "dop-modulation",
-    status: "done",
-    statusText: "已复现",
-    venue: "Nature 657 · 2026",
-    title: "偏振度调制：用相位统计把庞加莱球内部变成信息通道",
-    sum: "把偏振度 ρ 变成可逐点编程的自由度：只藏在 DOP 里的字母与偏振色。",
-    cats: ["light-field", "optical-computing"],
-    tags: ["Python", "Jones矩阵", "角谱传播", "偏振度", "庞加莱球", "偏振色", "DOP"],
-    cover: "assets/img/dop-modulation/cover.jpg",
-    href: "reproductions/dop-modulation.html"
   }
 ];
 
